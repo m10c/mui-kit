@@ -23,7 +23,7 @@
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
-    "prepublishOnly": "npm run build",
+    "prepare": "tsup",
     "ts": "tsc --noEmit",
     "lint": "eslint src/",
     "pretty": "prettier --write \"src/**/*.{ts,tsx}\"",
