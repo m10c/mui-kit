@@ -2,10 +2,7 @@ import { defineConfig } from 'tsup';
 
 export default defineConfig({
   entry: {
-    'theme/index': 'src/theme/index.ts',
-    'components/index': 'src/components/index.ts',
-    'form/index': 'src/form/index.ts',
-    'hooks/index': 'src/hooks/index.ts',
+    index: 'src/index.ts',
   },
   format: ['esm'],
   dts: true,
